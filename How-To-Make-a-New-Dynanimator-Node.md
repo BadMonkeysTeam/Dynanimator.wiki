@@ -8,10 +8,11 @@ Basically all Dynanimator nodes have the same structure, so you can use any of t
 ##Dynanimate nodes
 A ```Dynanimate ....``` node typically looks like this:
 ![A look inside a Dynanimate node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimateNodeExample.PNG)
-###Necessary nodes
-A ```Dynanimate ....``` node always contains the following elements:
-- a ```List.Map``` node
-- a ```Code Block``` node with the formula ```0..(n-1)``` that feeds the ```list``` input of the ```List.Map``` node
-- a ```DynanimatorFunction ....``` custom node that feeds the ```f(x)``` input of the ```List.Map``` node
-- several ```Input``` nodes
-- an ```Output``` node attached to the output port of the ```List.Map``` node, its **label left blank**
+It always contains the following elements:
+- A ```List.Map``` node
+- A ```Code Block``` node with the formula ```0..(n-1)``` that feeds the ```list``` input of the ```List.Map``` node
+- A ```DynanimatorFunction ....``` custom node that feeds the ```f(x)``` input of the ```List.Map``` node
+    - The ```Iteration``` input is left unconnected
+- Several ```Input``` nodes
+- An ```Output``` node attached to the output port of the ```List.Map``` node
+    - Its label should be left **blank**
