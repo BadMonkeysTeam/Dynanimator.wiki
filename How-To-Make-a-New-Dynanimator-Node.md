@@ -2,13 +2,18 @@ Making a Dynanimator node isn't rocket science. Any self-respecting Dynamo user 
 
 Basically all Dynanimator nodes have the same structure, so you can use any of them as a template to make your own Dynanimator nodes. The Dynanimator package contains three kinds of nodes which you can identify by their names:
 - [```Dynanimate ....```](#dynanimate-nodes): These are the top level nodes that you want to use in your workflow.
-- ```DynanimatorFunction ....```: These are nested in the ```Dynanimate ....``` nodes
--  ```DynanimatorNestedFunction ....```: These are nested in some of the ```DynanimatorFunction ....``` nodes
+- [```DynanimatorFunction ....```](#dynanimatorfunction-nodes): These are nested in the [```Dynanimate ....``` nodes](#dynanimate-nodes)
+- [```DynanimatorNestedFunction ....```](#dynanimatornestedfunction-nodes): These are nested in some of the [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes)
+
+##Categorization
+Dynanimator nodes use the following categories:
+- 
 
 ##Dynanimate nodes
 A ```Dynanimate ....``` node typically looks like this:
 ![A look inside a Dynanimate node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimateNodeExample.PNG)
-It always contains the following elements:
+
+It creates a number sequence which is then run through a ```DynanimatorFunction ....``` using a ```List.Map``` node. It always contains the following elements:
 - A ```List.Map``` node
 - A ```Code Block``` node with the formula ```0..(n-1)``` that feeds the ```list``` input of the ```List.Map``` node
 - A ```DynanimatorFunction ....``` custom node that feeds the ```f(x)``` input of the ```List.Map``` node
