@@ -1,0 +1,2 @@
+Before publishing a new version of the package make sure to check all items on the following list:
+- **Check node categories**: Make sure that all nodes are categorized properly according to the [node categorization guide](How-To-Make-a-New-Dynanimator-Node#node-categorization)
