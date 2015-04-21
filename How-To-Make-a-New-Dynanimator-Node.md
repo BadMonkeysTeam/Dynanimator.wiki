@@ -45,3 +45,20 @@ It creates a number sequence which is then run through a [```DynanimatorFunction
     - All other necessary inputs
 - An ```Output``` node attached to the output port of the ```List.Map``` node
     - Its label should be left **blank**
+
+##DynanimatorNestedFunction nodes
+A ```DynanimatorNestedFunction ....``` node typically looks like this:
+![A look inside a DynanimatorNestedFunction node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorNestedFunctionNodeExample.PNG)
+
+It creates a number sequence which is then run through a [```DynanimatorFunction ....``` node](#dynanimatorfunction-nodes) using a ```List.Map``` node. It always contains the following elements:
+- A ```List.Map``` node
+- A ```Code Block``` node with the formula ```0..(n-1)``` that feeds the ```list``` input of the ```List.Map``` node
+- A [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes) that feeds the ```f(x)``` input of the ```List.Map``` node
+    - The ```Iteration``` input is left **unconnected**
+- Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
+    - ```Iterations```
+    - ```Directory Path```
+    - ```View``` (if applicable)
+    - All other necessary inputs
+- An ```Output``` node attached to the output port of the ```List.Map``` node
+    - Its label should be left **blank**
