@@ -71,5 +71,5 @@ This type of node is **only** required if a workflow needs to consist of several
     - ```Total Iterations```
         - This input needs to be connected to **all** of the above operations
     - All other necessary inputs
-- An ```Output``` node attached to the output port of the ```List.Map``` node
+- An ```Output``` node attached to the output port of the ```List.Create``` node
     - Its label should always read ```func```
