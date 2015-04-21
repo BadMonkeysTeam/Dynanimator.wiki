@@ -6,8 +6,11 @@ Basically all Dynanimator nodes have the same structure, so you can use any of t
 - [```DynanimatorNestedFunction ....```](#dynanimatornestedfunction-nodes): These are nested in some of the [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes)
 
 ##Categorization
-Dynanimator nodes use the following categories:
-- 
+Dynanimator nodes currently use the following categories:
+- ```Dynanimator.Cameras```: For [```Dynanimate ....```](#dynanimate-nodes) that perform camera animations
+- ```Dynanimator.CombinedActions```: For [```Dynanimate ....```](#dynanimate-nodes) that perform multiple actions
+- ```Dynanimator.ElementProperties```: For [```Dynanimate ....```](#dynanimate-nodes) that alter element properties
+- ```Dynanimator.Functions```: For [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes) and [```DynanimatorNestedFunction ....``` nodes](#dynanimatornestedfunction-nodes)
 
 ##Dynanimate nodes
 A ```Dynanimate ....``` node typically looks like this:
