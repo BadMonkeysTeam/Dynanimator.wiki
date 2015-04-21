@@ -1,9 +1,3 @@
-- [Overview](#overview)
-- [Node categorization](#node-categorization)
-- [Dynanimate nodes](#dynanimate-nodes)
-- [DynanimatorFunction nodes](#dynanimatorfunction-nodes)
-- [DynanimatorNestedFunction nodes](#dynanimatornestedfunction-nodes)
-
 ##Overview
 Making a Dynanimator node isn't rocket science. Any self-respecting Dynamo user can do it. Here's how:
 
