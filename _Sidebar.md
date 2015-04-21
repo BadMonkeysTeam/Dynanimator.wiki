@@ -1,5 +1,0 @@
-- [Overview](#overview)
-- [Node categorization](#node-categorization)
-- [Dynanimate nodes](#dynanimate-nodes)
-- [DynanimatorFunction nodes](#dynanimatorfunction-nodes)
-- [DynanimatorNestedFunction nodes](#dynanimatornestedfunction-nodes)
