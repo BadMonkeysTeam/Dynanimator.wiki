@@ -4,4 +4,4 @@ Before publishing a new version of the package make sure to check all items on t
 - **Check package dependencies**: Make sure to have the most current versions of all dependencies installed. *For more background on the reasons for this, see [this Dynamo issue](https://github.com/DynamoDS/Dynamo/issues/3433).*
     - Dynanimator currently has the following dependencies:
       - ```Clockwork for Dynamo 0.7.x```
-    - This also means that a new Dynanimator version should be published whenever one of its dependencies is updated on the package manager.
+    - This also means that a new Dynanimator version should be published **every time** one of its dependencies is updated on the package manager.
