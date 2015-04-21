@@ -40,18 +40,21 @@ It creates a number sequence which is then run through a [```DynanimatorFunction
 A ```DynanimatorFunction ....``` node typically looks like this:
 ![A look inside a DynanimatorFunction node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorFunctionNodeExample.PNG)
 
-It creates a number sequence which is then run through a [```DynanimatorFunction ....``` node](#dynanimatorfunction-nodes) using a ```List.Map``` node. It always contains the following elements:
-- A ```List.Map``` node
-- A ```Code Block``` node with the formula ```0..(n-1)``` that feeds the ```list``` input of the ```List.Map``` node
-- A [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes) that feeds the ```f(x)``` input of the ```List.Map``` node
-    - The ```Iteration``` input is left **unconnected**
+Using ```Function.Compose```, it creates a function that consists of two sequential operations:  
+- An operation that alters the Revit model
+- An operation that exports the model state (typically as an image)
+
+It always contains the following elements:
+- A ```Function.Compose``` node
+- ```Transaction.End``` nodes at the end of each operation that feeds into the ```Function.Compose``` node
+- Two sequential operations as described above
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
-    - ```Iterations```
+    - ```Iteration```
+        - This input needs to be connected to both of the above operations
+    - ```Total Iterations```
     - ```Directory Path```
     - ```View``` (if applicable)
     - All other necessary inputs
-- An ```Output``` node attached to the output port of the ```List.Map``` node
-    - Its label should be left **blank**
 
 ##DynanimatorNestedFunction nodes
 A ```DynanimatorNestedFunction ....``` node typically looks like this:
