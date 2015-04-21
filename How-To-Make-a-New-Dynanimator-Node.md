@@ -48,6 +48,8 @@ It always contains the following elements:
 - A ```Function.Compose``` node
 - ```Transaction.End``` nodes at the end of each operation that feeds into the ```Function.Compose``` node
 - Two sequential operations as described above
+    - The operation that alters the model will typically contain a ```Code Block``` node that computes the parameter for the current iteration which is then used to drive a node that alters the model state
+    - The operation that records the model state will typically contain a node that assembles a file name and a node that exports the model state to that file name.
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
     - ```Iteration```
         - This input needs to be connected to both of the above operations
