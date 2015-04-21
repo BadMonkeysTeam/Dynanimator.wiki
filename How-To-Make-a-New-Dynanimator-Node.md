@@ -62,8 +62,8 @@ It always contains the following elements:
 A ```DynanimatorNestedFunction ....``` node typically looks like this:
 ![A look inside a DynanimatorNestedFunction node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorNestedFunctionNodeExample.PNG)
 
-This type of node is **only** required if a workflow needs to consist of several operations that alter the model state. Using a ```List.Map``` node, it creates a list of model-altering operations. It always contains the following elements:
-- A ```List.Map``` node
+This type of node is **only** required if a workflow needs to consist of several operations that alter the model state. Using a ```List.Create``` node, it creates a list of model-altering operations. It always contains the following elements:
+- A ```List.Create``` node
 - Several operations that alter the model state
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
     - ```Iteration```
