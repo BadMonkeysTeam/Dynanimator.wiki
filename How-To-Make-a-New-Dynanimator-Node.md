@@ -1,8 +1,10 @@
+- [Overview](#overview)
 - [Node categorization](#node-categorization)
 - [Dynanimate nodes](#dynanimate-nodes)
 - [DynanimatorFunction nodes](#dynanimatorfunction-nodes)
 - [DynanimatorNestedFunction nodes](#dynanimatornestedfunction-nodes)
 
+##Overview
 Making a Dynanimator node isn't rocket science. Any self-respecting Dynamo user can do it. Here's how:
 
 Basically all Dynanimator nodes have the same structure, so you can use any of them as a template to make your own Dynanimator nodes. The Dynanimator package contains three kinds of nodes which you can identify by their names:
