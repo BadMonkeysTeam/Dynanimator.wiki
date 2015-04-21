@@ -1,15 +1,20 @@
+- [Node categorization](#node-categorization)
+- [Dynanimate nodes](#dynanimate-nodes)
+- [DynanimatorFunction nodes](#dynanimatorfunction-nodes)
+- [DynanimatorNestedFunction nodes](#dynanimatornestedfunction-nodes)
+
 Making a Dynanimator node isn't rocket science. Any self-respecting Dynamo user can do it. Here's how:
 
 Basically all Dynanimator nodes have the same structure, so you can use any of them as a template to make your own Dynanimator nodes. The Dynanimator package contains three kinds of nodes which you can identify by their names:
-- [```Dynanimate ....```](#dynanimate-nodes): These are the top level nodes that you want to use in your workflow.
-- [```DynanimatorFunction ....```](#dynanimatorfunction-nodes): These are nested in the [```Dynanimate ....``` nodes](#dynanimate-nodes)
-- [```DynanimatorNestedFunction ....```](#dynanimatornestedfunction-nodes): These are nested in some of the [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes)
+- [Dynanimate nodes](#dynanimate-nodes): These are the top level nodes that you want to use in your workflow.
+- [DynanimatorFunction nodes](#dynanimatorfunction-nodes): These are nested in the [```Dynanimate ....``` nodes](#dynanimate-nodes)
+- [DynanimatorNestedFunction nodes](#dynanimatornestedfunction-nodes): These are nested in some of the [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes)
 
-##Categorization
+##Node categorization
 Dynanimator nodes currently use the following categories:
-- ```Dynanimator.Cameras```: For [```Dynanimate ....```](#dynanimate-nodes) that perform camera animations
-- ```Dynanimator.CombinedActions```: For [```Dynanimate ....```](#dynanimate-nodes) that perform multiple actions
-- ```Dynanimator.ElementProperties```: For [```Dynanimate ....```](#dynanimate-nodes) that alter element properties
+- ```Dynanimator.Cameras```: For [```Dynanimate ....``` nodes](#dynanimate-nodes) that perform camera animations
+- ```Dynanimator.CombinedActions```: For [```Dynanimate ....``` nodes](#dynanimate-nodes) that perform multiple actions
+- ```Dynanimator.ElementProperties```: For [```Dynanimate ....``` nodes](#dynanimate-nodes) that alter element properties
 - ```Dynanimator.Functions```: For [```DynanimatorFunction ....``` nodes](#dynanimatorfunction-nodes) and [```DynanimatorNestedFunction ....``` nodes](#dynanimatornestedfunction-nodes)
 
 ##Dynanimate nodes
