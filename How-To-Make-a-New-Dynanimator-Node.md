@@ -64,7 +64,7 @@ A ```DynanimatorNestedFunction ....``` node typically looks like this:
 
 This type of node is **only** required if a workflow needs to consist of several operations that alter the model state. Using a ```List.Create``` node, it creates a list of model-altering operations. It always contains the following elements:
 - A ```List.Create``` node
-- Several operations that alter the model state
+- Several operations that alter the model state, feeding their results into the ```List.Create``` node
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
     - ```Iteration```
         - This input needs to be connected to **all** of the above operations
