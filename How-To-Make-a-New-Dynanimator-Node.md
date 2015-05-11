@@ -1,3 +1,7 @@
+**PLEASE NOTE THAT THIS GUIDE IS CURRENTLY NOT UP-TO-DATE.**
+
+**IT SHALL BE REVISED SHORTLY.**
+
 - [Overview](#overview)
 - [Node categorization](#node-categorization)
 - [Dynanimate nodes](#dynanimate-nodes)
