@@ -1,18 +1,22 @@
+#Animate Cameras
 ## Camera And Target Position
 ![Camera And Target Position](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Camera And Target Position.gif)
 ## Camera Position With Fixed Target
 ![Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Camera Position With Fixed Target.gif)
+## Target Position With Fixed Camera
+![Target Position With Fixed Camera](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Target Position With Fixed Camera.gif)
+#Animate Document Properties
+## Phases
+![Phases](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases.gif)
+#Animate Element Properties
 ## Element Color
 ![Element Color](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Element Color.gif)
 ## Element Transparency
 ![Element Transparency](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Element Transparency.gif)
-## Numeric Parameter And Camera Position With Fixed Target
-![Numeric Parameter And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Numeric Parameter And Camera Position With Fixed Target.gif)
 ## Numeric Parameter
 ![Numeric Parameter](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Numeric Parameter.gif)
+#Combine Multiple Techniques
 ## Phases And Camera Position With Fixed Target
 ![Phases And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases And Camera Position With Fixed Target.gif)
-## Phases
-![Phases](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases.gif)
-## Target Position With Fixed Camera
-![Target Position With Fixed Camera](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Target Position With Fixed Camera.gif)
+## Numeric Parameter And Camera Position With Fixed Target
+![Numeric Parameter And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Numeric Parameter And Camera Position With Fixed Target.gif)
