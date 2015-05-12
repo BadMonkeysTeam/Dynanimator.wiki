@@ -1,4 +1,5 @@
 Before publishing a new version of the package make sure to check all items on the following list:
+- **Replace package contents**: Replace everything in the local package subfolders ```dyf``` and ```extra``` with the contents of the respective subfolders of folder ```package``` on the repository.
 - **Check node categories**: Make sure that all nodes are categorized properly according to the [node categorization guide](How-To-Make-a-New-Dynanimator-Node#node-categorization)
 - **Check node input and output labels**: For new nodes, make sure that the input and output labels are correctly named and sorted in the correct order as detailed in the [guide](How-To-Make-a-New-Dynanimator-Node). 
     - Changing the input order of an already published node will break existing workflows.
