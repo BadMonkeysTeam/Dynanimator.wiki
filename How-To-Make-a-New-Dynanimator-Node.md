@@ -4,6 +4,9 @@
 - [Dynanimate nodes](#dynanimate-nodes)
 - [DynanimatorFunction nodes](#dynanimatorfunction-nodes)
 - [DynanimatorFunctionHelper nodes](#dynanimatorfunctionhelper-nodes)
+    - [For model alteration](#dynanimatorfunctionhelper-nodes-for-model-alteration)
+    - [For combined actions](#dynanimatorfunctionhelper-nodes-for-combined-actions)
+    - [For model alteration](#dynanimatorfunctionhelper-nodes-for-model-state-export)
 
 ##Overview
 Making a Dynanimator node isn't rocket science. Any self-respecting Dynamo user can do it. Here's how:
