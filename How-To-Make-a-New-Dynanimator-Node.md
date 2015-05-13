@@ -13,7 +13,7 @@ Making a Dynanimator node isn't rocket science. Any self-respecting Dynamo user 
 
 Basically all Dynanimator nodes have the same structure, so you can use any of them as a template to make your own Dynanimator nodes. The Dynanimator package contains three kinds of nodes which you can identify by their names:
 - [```Dynanimate```](#dynanimate-nodes) nodes: These are the top level nodes that you want to use in your workflow.
-- [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes: These are nested in the [```Dynanimate``` nodes](#dynanimate-nodes). They combine one or several model altering operations with an export operation.
+- [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes: These are nested in the [```Dynanimate```](#dynanimate-nodes) nodes. They combine one or several model altering operations with an export operation.
 - [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes: These are nested in the [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes. They perform an operation on an iteration step.
 
 ##Node categorization
