@@ -6,7 +6,7 @@
 - [DynanimatorFunctionHelper nodes](#dynanimatorfunctionhelper-nodes)
     - [For model alteration](#dynanimatorfunctionhelper-nodes-for-model-alteration)
     - [For combined actions](#dynanimatorfunctionhelper-nodes-for-combined-actions)
-    - [For model alteration](#dynanimatorfunctionhelper-nodes-for-model-state-export)
+    - [For model state export](#dynanimatorfunctionhelper-nodes-for-model-state-export)
 
 ##Overview
 Making a Dynanimator node isn't rocket science. Any self-respecting Dynamo user can do it. Here's how:
@@ -71,8 +71,8 @@ It typically contains the following elements:
 ##DynanimatorFunctionHelper nodes
 These nodes can have several tasks, but the commonality is that all of them perform an action on a givn iteration step. Their specific properties are discussed below. Regardless of the particular node task, all of them typically contain the following elements:
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
-    - ```Iteration``` (if applicable - not present in ```Export``` nodes)
-    - ```Total Iterations``` (if applicable - not present in ```Export``` nodes)
+    - ```Iteration``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
+    - ```Total Iterations``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
     - All other necessary inputs
 - An ```Output``` node attached to the last node of the graph
 
