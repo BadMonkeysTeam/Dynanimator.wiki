@@ -106,5 +106,5 @@ It typically contains the following elements:
     - Directory delimiter ```\```
     - The name of the view by feeding the ```View``` input into an ```Element.Name``` node
     - Another delimiter: ```_```
-    - A number to identify the specific output file fed by the ```NameSuffix``` input, typically converted to a string using a ```String from Object``` node
+    - A number (or in some cases a string) to identify the specific output file fed by the ```NameSuffix``` input, typically converted to a string using a ```String from Object``` node. This input is optional.
     - The file extension
