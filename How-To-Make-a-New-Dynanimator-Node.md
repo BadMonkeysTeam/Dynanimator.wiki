@@ -59,7 +59,7 @@ Using ```Function.Compose```, it creates a function that consists of two sequent
 It typically contains the following elements:
 - A ```Function.Compose``` node
 - ```Transaction.End``` nodes at the end of each operation that feeds into the ```Function.Compose``` node
-- Two sequential operations as described above. These will typically be two [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes. In some cases the first operation may not be encapsualted in a [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) node, e.g. ```DynanimatorFunction Phases```.
+- Two sequential operations as described above. These will typically be two [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes. In some cases the first operation may not be encapsulated in a [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) node, e.g. ```DynanimatorFunction Phases```.
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
     - ```Iteration``` (if applicable)
         - This input needs to be connected to **both** of the above operations
