@@ -6,7 +6,7 @@
 ## Target Position With Fixed Camera
 ![Target Position With Fixed Camera](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Target Position With Fixed Camera.gif)
 #Animate Document Properties
-## Design Options
+## Design Options (coming soon)
 ![Design Options](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Design Options.gif)
 ## Phases
 ![Phases](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases.gif)
