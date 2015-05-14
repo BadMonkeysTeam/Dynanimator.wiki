@@ -91,7 +91,7 @@ It typically contains the following elements:
 ###DynanimatorFunctionHelper nodes for combined actions
 A ```DynanimatorFunctionHelper``` node for **combined actions** typically looks like this:
 ![A look inside a DynanimatorFunctionHelper node for combined actions](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorFunctionHelperCombinedNodeExample.PNG)
-This type of node is **only** required if a workflow needs to consist of *multiple* operations that alter the model state. Using a ```List.Create``` node, it can combine a number of model-altering operations. It typically contains the following elements:
+This type of node is **only** required if a workflow needs to consist of **multiple** operations that alter the model state. Using a ```List.Create``` node, it can combine a number of model-altering operations. It typically contains the following elements:
 - A ```List.Create``` node
 - Several operations that alter the model state, feeding their results into the ```List.Create``` node. These are typically other [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes.
 - Note that the ```Iteration``` and ```Total Iterations``` inputs need to be connected to **all** of the above operations
