@@ -69,7 +69,7 @@ It typically contains the following elements:
     - All other necessary inputs
 
 ##DynanimatorFunctionHelper nodes
-These nodes can have several tasks, but the commonality is that all of them perform an action on a givn iteration step. Their specific properties are discussed below. Regardless of the particular node task, all of them typically contain the following elements:
+These nodes can have several tasks, but the commonality is that all of them perform an action on a given iteration step. Their specific properties are discussed below. Regardless of the particular node task, all of them typically contain the following elements:
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
     - ```Iteration``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
     - ```Total Iterations``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
