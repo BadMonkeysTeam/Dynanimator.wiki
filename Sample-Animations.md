@@ -15,7 +15,7 @@
 ![Camera And Target Position](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Camera And Target Position.gif)
 ## Camera Position With Fixed Target
 ![Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Camera Position With Fixed Target.gif)
-## Solar Study
+## Solar Study (coming soon)
 ![Solar Study](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Solar Study.gif)
 ## Target Position With Fixed Camera
 ![Target Position With Fixed Camera](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Target Position With Fixed Camera.gif)
