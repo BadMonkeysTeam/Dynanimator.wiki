@@ -41,7 +41,7 @@ It creates a number sequence which is then run through a [```DynanimatorFunction
 - A [```DynanimatorFunction```](#dynanimatorfunction-nodes) node that feeds the ```f(x)``` input of the ```List.Map``` node
     - The ```Iteration``` input is left **unconnected**
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
-    - ```Iterations```
+    - ```Iterations``` (if applicable)
     - ```Directory Path```
     - ```View``` (if applicable)
     - All other necessary inputs
