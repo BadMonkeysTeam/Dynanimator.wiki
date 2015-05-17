@@ -70,12 +70,7 @@ These nodes can have the following tasks:
 - [Model alteration](#dynanimatorfunctionhelper-nodes-for-model-alteration)
 - [Model state export](#dynanimatorfunctionhelper-nodes-for-model-state-export)
 
-What they all have in common is that they perform an action on a given iteration step. The specific properties of the different node types are discussed below. Regardless of the particular node task, most of them typically contain the following elements:
-- Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
-    - ```Iteration``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
-    - ```Total Iterations``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
-    - All other necessary inputs
-- An ```Output``` node attached to the last node of the graph
+What they both have in common is that they perform an action on a given iteration step. The specific properties of the two different node types are discussed below. 
 
 ###DynanimatorFunctionHelper nodes for model alteration
 A ```DynanimatorFunctionHelper``` node for **model alteration** typically looks like this:
@@ -83,6 +78,11 @@ A ```DynanimatorFunctionHelper``` node for **model alteration** typically looks 
 It typically contains the following elements:
 - A ```Code Block``` node with a formula that remaps the current iteration to the format required for the operation.
 - A node or sequence of nodes that performs a model altering operation based on the given inputs.
+- Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
+    - ```Iteration``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
+    - ```Total Iterations``` (if applicable - not present in [export nodes](#dynanimatorfunctionhelper-nodes-for-model-state-export))
+    - All other necessary inputs
+- An ```Output``` node attached to the last node of the graph
 
 ###DynanimatorFunctionHelper nodes for model state export
 A ```DynanimatorFunctionHelper``` node for **model state export** typically looks like this:
