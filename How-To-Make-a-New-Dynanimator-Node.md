@@ -52,17 +52,15 @@ It creates a number sequence which is then run through a [```DynanimatorFunction
 A ```DynanimatorFunction``` node typically looks like this:
 ![A look inside a DynanimatorFunction node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionNodeExample.PNG)
 
-Using ```Function.Compose```, it creates a function that consists of two sequential operations:  
-- An operation that **alters** the Revit model
+Theis type of node always consists of a sequence of operations:  
+- One or several operation(s) that **alter(s)** the Revit model
 - An operation that **exports** the model state
 
 It typically contains the following elements:
-- A ```Function.Compose``` node
-- ```Transaction.End``` nodes at the end of each operation that feeds into the ```Function.Compose``` node
-- Two sequential operations as described above. These will typically be two [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes. In some cases the first operation may not be encapsulated in a [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) node, e.g. ```DynanimatorFunction Phases```.
+- Several sequential operations as described above. These will typically be [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes (with some exceptions, e.g. ```DynanimatorFunction Phases```). These operations need to be linked to each other to ensure sequential processing. Linking is typically achieved by connecting either ```View``` or ```Iteration``` outputs and inputs with each other.
+- A ```Transaction.End``` node between the last model altering operation and the model export operation to ensure model regeneration before exporting
 - Several ```Input``` nodes, in the following order (it just makes sense to always have the same input order):
     - ```Iteration``` (if applicable)
-        - This input needs to be connected to **both** of the above operations
     - ```Total Iterations``` (if applicable)
     - ```Directory Path```
     - ```View``` (if applicable)
