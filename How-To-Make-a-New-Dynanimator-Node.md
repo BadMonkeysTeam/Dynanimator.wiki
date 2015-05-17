@@ -33,7 +33,7 @@ Node naming follows some basic rules:
 
 ##Dynanimate nodes
 A ```Dynanimate``` node typically looks like this:
-![A look inside a Dynanimate node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimateNodeExample.PNG)
+![A look inside a Dynanimate node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimateNodeExample.PNG)
 
 It creates a number sequence which is then run through a [```DynanimatorFunction```](#dynanimatorfunction-nodes) node using a ```List.Map``` node. It typically contains the following elements:
 - A ```List.Map``` node
@@ -50,7 +50,7 @@ It creates a number sequence which is then run through a [```DynanimatorFunction
 
 ##DynanimatorFunction nodes
 A ```DynanimatorFunction``` node typically looks like this:
-![A look inside a DynanimatorFunction node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorFunctionNodeExample.PNG)
+![A look inside a DynanimatorFunction node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionNodeExample.PNG)
 
 Using ```Function.Compose```, it creates a function that consists of two sequential operations:  
 - An operation that **alters** the Revit model
@@ -83,14 +83,14 @@ What they all have in common is that they perform an action on a given iteration
 
 ###DynanimatorFunctionHelper nodes for model alteration
 A ```DynanimatorFunctionHelper``` node for **model alteration** typically looks like this:
-![A look inside a DynanimatorFunctionHelper node for model alteration](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorFunctionHelperAlterationNodeExample.PNG)
+![A look inside a DynanimatorFunctionHelper node for model alteration](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionHelperAlterationNodeExample.PNG)
 It typically contains the following elements:
 - A ```Code Block``` node with a formula that remaps the current iteration to the format required for the operation.
 - A node or sequence of nodes that performs a model altering operation based on the given inputs.
 
 ###DynanimatorFunctionHelper nodes for combined actions
 A ```DynanimatorFunctionHelper``` node for **combined actions** typically looks like this:
-![A look inside a DynanimatorFunctionHelper node for combined actions](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorFunctionHelperCombinedNodeExample.PNG)
+![A look inside a DynanimatorFunctionHelper node for combined actions](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionHelperCombinedNodeExample.PNG)
 This type of node is **only** required if a workflow needs to consist of **multiple** operations that alter the model state. Using a ```List.Create``` node, it can combine a number of model-altering operations. It typically contains the following elements:
 - A ```List.Create``` node
 - Several operations that alter the model state, feeding their results into the ```List.Create``` node. These are typically other [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes.
@@ -98,7 +98,7 @@ This type of node is **only** required if a workflow needs to consist of **multi
 
 ###DynanimatorFunctionHelper nodes for model state export
 A ```DynanimatorFunctionHelper``` node for **model state export** typically looks like this:
-![A look inside a DynanimatorFunctionHelper node for model state export](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki_imgs/DynanimatorFunctionHelperExportNodeExample.PNG)
+![A look inside a DynanimatorFunctionHelper node for model state export](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionHelperExportNodeExample.PNG)
 It typically contains the following elements:
 - A node that exports the model state.
 - A ```String.Concat``` node that assembles the file path for the export function. The filename typically consists of the follwoing elements:
