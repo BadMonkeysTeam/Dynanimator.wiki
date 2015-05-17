@@ -5,7 +5,6 @@
 - [DynanimatorFunction nodes](#dynanimatorfunction-nodes)
 - [DynanimatorFunctionHelper nodes](#dynanimatorfunctionhelper-nodes)
     - [For model alteration](#dynanimatorfunctionhelper-nodes-for-model-alteration)
-    - [For combined actions](#dynanimatorfunctionhelper-nodes-for-combined-actions)
     - [For model state export](#dynanimatorfunctionhelper-nodes-for-model-state-export)
 
 ##Overview
@@ -85,14 +84,6 @@ A ```DynanimatorFunctionHelper``` node for **model alteration** typically looks 
 It typically contains the following elements:
 - A ```Code Block``` node with a formula that remaps the current iteration to the format required for the operation.
 - A node or sequence of nodes that performs a model altering operation based on the given inputs.
-
-###DynanimatorFunctionHelper nodes for combined actions
-A ```DynanimatorFunctionHelper``` node for **combined actions** typically looks like this:
-![A look inside a DynanimatorFunctionHelper node for combined actions](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionHelperCombinedNodeExample.PNG)
-This type of node is **only** required if a workflow needs to consist of **multiple** operations that alter the model state. Using a ```List.Create``` node, it can combine a number of model-altering operations. It typically contains the following elements:
-- A ```List.Create``` node
-- Several operations that alter the model state, feeding their results into the ```List.Create``` node. These are typically other [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes.
-- Note that the ```Iteration``` and ```Total Iterations``` inputs need to be connected to **all** of the above operations
 
 ###DynanimatorFunctionHelper nodes for model state export
 A ```DynanimatorFunctionHelper``` node for **model state export** typically looks like this:
