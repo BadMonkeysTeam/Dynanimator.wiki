@@ -51,7 +51,7 @@ It creates a number sequence which is then run through a [```DynanimatorFunction
 A ```DynanimatorFunction``` node typically looks like this:
 ![A look inside a DynanimatorFunction node](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionNodeExample.PNG)
 
-Theis type of node always consists of a sequence of operations:  
+This type of node always consists of a sequence of operations:  
 - One or several operation(s) that **alter(s)** the Revit model
 - An operation that **exports** the model state
 
