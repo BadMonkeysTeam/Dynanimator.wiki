@@ -66,9 +66,8 @@ It typically contains the following elements:
     - All other necessary inputs
 
 ##DynanimatorFunctionHelper nodes
-These nodes can have several tasks:
+These nodes can have the following tasks:
 - [Model alteration](#dynanimatorfunctionhelper-nodes-for-model-alteration)
-- [Combined actions](#dynanimatorfunctionhelper-nodes-for-combined-actions)
 - [Model state export](#dynanimatorfunctionhelper-nodes-for-model-state-export)
 
 What they all have in common is that they perform an action on a given iteration step. The specific properties of the different node types are discussed below. Regardless of the particular node task, most of them typically contain the following elements:
