@@ -26,3 +26,5 @@
 ![Phases And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases And Camera Position With Fixed Target.gif)
 ## Numeric Parameter And Camera Position With Fixed Target
 ![Numeric Parameter And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Numeric Parameter And Camera Position With Fixed Target.gif)
+## Solar Study And Camera Position With Fixed Target
+![Solar Study And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Solar Study And Camera Position With Fixed Target.gif)
