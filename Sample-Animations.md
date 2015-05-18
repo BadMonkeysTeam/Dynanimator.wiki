@@ -20,6 +20,8 @@
 ## Target Position With Fixed Camera
 ![Target Position With Fixed Camera](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Target Position With Fixed Camera.gif)
 #Combine Multiple Techniques
+## Element Transparency And Camera Position With Fixed Target
+![Element Transparency And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Element Transparency And Camera Position With Fixed Target.gif)
 ## Phases And Camera Position With Fixed Target
 ![Phases And Camera Position With Fixed Target](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases And Camera Position With Fixed Target.gif)
 ## Numeric Parameter And Camera Position With Fixed Target
