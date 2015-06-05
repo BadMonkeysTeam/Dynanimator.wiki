@@ -18,11 +18,11 @@ Basically all Dynanimator nodes have the same structure, so you can use any of t
 ##Node categorization
 Dynanimator nodes currently use the following categories:
 - ```Dynanimator._Functions_```: Depending on what they do, [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes should be grouped in one of the subcategories of this category:
-    - CloudRendering
-    - ImageExport
+    - ```CloudRendering```
+    - ```ImageExport```
 - ```Dynanimator._Helpers_```: Depending on what they do, [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes should be grouped in one of the subcategories of this category:
-    - Export
-    - ModelAteration
+    - ```Export```
+    - ```ModelAteration```
 - ```Dynanimator.CloudRendering```: All [```Dynanimate```](#dynanimate-nodes) nodes that create cloud renderings should be grouped in this category.
 - ```Dynanimator.ImageExport```: All [```Dynanimate```](#dynanimate-nodes) nodes that export an image should be grouped in this category.
 
