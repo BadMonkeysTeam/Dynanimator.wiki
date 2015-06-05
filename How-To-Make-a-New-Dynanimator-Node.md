@@ -17,8 +17,13 @@ Basically all Dynanimator nodes have the same structure, so you can use any of t
 
 ##Node categorization
 Dynanimator nodes currently use the following categories:
-- ```Dynanimator._Functions_```: All [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes should be grouped in this category.
-- ```Dynanimator._Helpers_```: All [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes should be grouped in this category.
+- ```Dynanimator._Functions_```: Depending on what they do, [```DynanimatorFunction```](#dynanimatorfunction-nodes) nodes should be grouped in one of the subcategories of this category:
+    - CloudRendering
+    - ImageExport
+- ```Dynanimator._Helpers_```: Depending on what they do, [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes should be grouped in one of the subcategories of this category:
+    - Export
+    - ModelAteration
+- ```Dynanimator.CloudRendering```: All [```Dynanimate```](#dynanimate-nodes) nodes that create cloud renderings should be grouped in this category.
 - ```Dynanimator.ImageExport```: All [```Dynanimate```](#dynanimate-nodes) nodes that export an image should be grouped in this category.
 
 In the future, as other export formats will be made available, they will receive their separate categories.
@@ -27,7 +32,7 @@ In the future, as other export formats will be made available, they will receive
 Node naming follows some basic rules:
 - Depending on what a node does, its name always starts with [```Dynanimate```](#dynanimate-nodes), [```DynanimatorFunction```](#dynanimatorfunction-nodes) or [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes).
 - The second part of the name describes what is being animated, e.g. ```Element Transparency```.
-- [```Dynanimate```](#dynanimate-nodes) node names also contain a third part that specifies the output format in parentheses, e.g. ```(As Image)```.
+- [```Dynanimate```](#dynanimate-nodes) and [```DynanimatorFunction```](#dynanimatorfunction-nodes) node names also contain a third part that specifies the output format in parentheses, e.g. ```(As Image)```.
 - [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes that perform an export operation shall be named  ```DynanimatorFunctionHelper ExportAsDATATYPE``` (where ```DATATYPE``` is, of course, to be replaced by the actual data type, e.g. ```ExportAsImage```.
 
 ##Dynanimate nodes
