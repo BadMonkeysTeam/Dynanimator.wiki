@@ -3,6 +3,7 @@
 ![Design Options](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Design Options.gif)
 ## Phases
 ![Phases](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases.gif)
+![Phases rendered in the Cloud](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Phases Rendered.gif)
 #Animate Element Properties
 ## Element Color
 ![Element Color](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Element Color.gif)
