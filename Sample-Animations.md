@@ -1,3 +1,6 @@
+#Animate Analysis Results
+## Face Analysis Display
+![Face Analysis Display](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Face Analysis Display.gif)
 #Animate Document Properties
 ## Design Options
 ![Design Options](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/sample_animations/Design Options.gif)
