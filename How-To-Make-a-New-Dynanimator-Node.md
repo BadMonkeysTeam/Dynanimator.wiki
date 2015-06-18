@@ -94,7 +94,7 @@ A ```DynanimatorFunctionHelper``` node for **model state export** typically look
 ![A look inside a DynanimatorFunctionHelper node for model state export](https://raw.githubusercontent.com/BadMonkeysInc/Dynanimator/master/wiki/DynanimatorFunctionHelperExportNodeExample.PNG)
 It typically contains the following elements:
 - A node that exports the model state.
-- A ```String.Concat``` node that assembles the file path for the export function. The filename typically consists of the follwoing elements:
+- A ```String.Concat``` node that assembles the file path for the export function. The filename typically consists of the following elements:
     - ```Directory Path``` input
     - Directory delimiter ```\```
     - The name of the view by feeding the ```View``` input into an ```Element.Name``` node
