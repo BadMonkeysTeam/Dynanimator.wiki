@@ -22,7 +22,7 @@ Dynanimator nodes currently use the following categories:
     - ```ImageExport```
 - ```Dynanimator._Helpers_```: Depending on what they do, [```DynanimatorFunctionHelper```](#dynanimatorfunctionhelper-nodes) nodes should be grouped in one of the subcategories of this category:
     - ```Export```
-    - ```ModelAteration```
+    - ```ModelAlteration```
 - ```Dynanimator.CloudRendering```: All [```Dynanimate```](#dynanimate-nodes) nodes that create cloud renderings should be grouped in this category.
 - ```Dynanimator.ImageExport```: All [```Dynanimate```](#dynanimate-nodes) nodes that export an image should be grouped in this category.
 
